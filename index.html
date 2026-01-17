@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>William Morais — Portfólio</title>
+  <meta name="description" content="Portfólio e currículo de William Morais." />
+
+  <!-- LINK PARA O CSS EXTERNO -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="wrap">
+    <header>
+      <div class="title">
+        <h1>William Lenon Souza Santos de Morais</h1>
+        <div class="subtitle">
+          Gestão de TI, Desenvolvimento Front-end, Gestão de Telecomunicações • Salvador/Bahia •
+          <span class="muted">Disponível para remoto/híbrido</span>
+        </div>
+
+        <div class="pillbar">
+          <span class="pill">📧 <a href="mailto:wl.williamlenon@gmail.com" target="_blank" rel="noopener noreferrer">wl.williamlenon@gmail.com</a></span>
+          <span class="pill">💼 <a href="https://www.linkedin.com/in/william-morais-19b199151/" target="_blank" rel="noopener noreferrer">LinkedIn</a></span>
+          <span class="pill">🧑‍💻 <a href="https://github.com/WilliamLenon" target="_blank" rel="noopener noreferrer">GitHub1</a></span>
+          <span class="pill">🧑‍💻 <a href="https://github.com/Schadelkonig" target="_blank" rel="noopener noreferrer">GitHub2</a></span>
+          <span class="pill">📄 <a href="./cv.pdf" target="_blank" rel="noopener noreferrer">Baixar CV (PDF)</a></span>
+        </div>
+      </div>
+
+      <div class="btnrow">
+        <a class="btn" href="#projetos">Ver Projetos</a>
+        <a class="btn secondary" href="#sobre">Sobre</a>
+        <a class="btn secondary" href="#contato">Contato</a>
+      </div>
+    </header>
+
+    <section class="grid">
+      <div class="card" id="sobre">
+        <h2>Sobre</h2>
+        <p class="muted sobre-texto">
+          Escreva aqui um resumo curto (4–6 linhas) destacando sua especialidade, stack principal,
+          resultados e o tipo de desafio que você resolve.
+        </p>
+
+        <h2 class="mt">Habilidades</h2>
+        <ul>
+          <li><b>Stack:</b> JavaScript/TypeScript, React, Node, Python</li>
+          <li><b>Ferramentas:</b> Git, Docker, CI/CD, Cloud</li>
+          <li><b>Boas práticas:</b> testes, Clean Code, acessibilidade</li>
+        </ul>
+
+        <h2 class="mt">Experiência</h2>
+        <ul>
+          <li><b>Empresa X</b> — Cargo (AAAA–AAAA)</li>
+          <li><b>Empresa Y</b> — Cargo (AAAA–AAAA)</li>
+        </ul>
+      </div>
+
+      <aside class="card" id="projetos">
+        <h2>Projetos em destaque</h2>
+
+        <div class="proj">
+          <div>
+            <a href="#">Projeto 1</a>
+            <div class="muted">Descrição curta <span class="k">Stack</span></div>
+          </div>
+          <div>
+            <a href="#">Projeto 2</a>
+            <div class="muted">Descrição curta <span class="k">Stack</span></div>
+          </div>
+        </div>
+
+        <h2 class="mt" id="contato">Contato</h2>
+        <p class="muted contato-texto">
+          Email: <a href="mailto:wl.williamlenon@gmail.com">wl.williamlenon@gmail.com</a><br/>
+          LinkedIn: <a href="https://www.linkedin.com/in/william-morais-19b199151/">Perfil</a>
+        </p>
+      </aside>
+    </section>
+
+    <footer>
+      <div>© <span id="y"></span> William Morais</div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

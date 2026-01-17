@@ -1,0 +1,158 @@
+:root {
+  --bg:#0b1220;
+  --card:#101a30;
+  --text:#eaf0ff;
+  --muted:#a7b3d6;
+  --accent:#6ea8fe;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Noto Sans";
+  background: radial-gradient(1200px 800px at 20% 10%, #172554 0%, var(--bg) 55%);
+  color: var(--text);
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.wrap {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 28px 18px 60px;
+}
+
+header {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.title {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(26px, 3vw, 38px);
+}
+
+.subtitle {
+  color: var(--muted);
+  max-width: 68ch;
+  line-height: 1.5;
+}
+
+.pillbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.pill {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  background: rgba(255,255,255,.06);
+  border: 1px solid rgba(255,255,255,.10);
+  padding: 10px 12px;
+  border-radius: 999px;
+  font-weight: 600;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1.2fr .8fr;
+  gap: 16px;
+  margin-top: 18px;
+}
+
+@media (max-width: 860px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.card {
+  background: rgba(16,26,48,.86);
+  border: 1px solid rgba(255,255,255,.10);
+  border-radius: 18px;
+  padding: 18px;
+}
+
+h2 {
+  margin: 0 0 10px;
+  font-size: 18px;
+}
+
+.mt {
+  margin-top: 16px;
+}
+
+ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+li {
+  margin: 8px 0;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.proj {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.proj a {
+  font-weight: 700;
+}
+
+.btnrow {
+  display: flex;
+  gap: 10px;
+}
+
+.btn {
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: rgba(110,168,254,.15);
+  border: 1px solid rgba(110,168,254,.35);
+  font-weight: 800;
+}
+
+.btn.secondary {
+  background: rgba(255,255,255,.06);
+  border: 1px solid rgba(255,255,255,.10);
+  font-weight: 700;
+}
+
+.k {
+  font-family: monospace;
+  font-size: 13px;
+}
+
+footer {
+  margin-top: 22px;
+  color: var(--muted);
+  font-size: 14px;
+}
